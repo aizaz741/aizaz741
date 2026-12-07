@@ -50,13 +50,11 @@ Worked across embedded systems design (PIC, ATMEL) and maintenance of electronic
 ## Education
 
 **M.Sc. Electrical Engineering - Politecnico di Milano**
-
-Thesis: Localization and Electrical Characterization of Open Defects in Integrated Circuits
-Sep. 2020 - Oct. 2023
-Grade: 100/110
+- Thesis: Localization and Electrical Characterization of Open Defects in Integrated Circuits
+- Sep. 2020 - Oct. 2023
+- Grade: 100/110
 
 **B.E. Industrial Electronics - NED Univeristy of Engineering & Technology**
-
-Thesis: Adaptable PID Controller for Industrial Hot and Cold Chamber - Delta PLC DVP20SX211T
-Dec. 2014 - Dec. 2018
-CGPA: 3.48/4.0
+- Thesis: Adaptable PID Controller for Industrial Hot and Cold Chamber - Delta PLC DVP20SX211T
+- Dec. 2014 - Dec. 2018
+- CGPA: 3.48/4.0
