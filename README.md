@@ -4,7 +4,7 @@
 
 I design and bring up electronics, from schematic and multilayer PCB layout to firmware and bench validation. I completed my M.Sc. in Electrical Engineering at Politecnico di Milano (Polimi) in Oct. 2023 with a grade of 100/110, my thesis work at Infineon Technologies, and most recently built RFID detection systems and 48V machine electronics at Scentronix. My experience spans power electronics, embedded C on STM32, and automated board testing. I'm looking for hardware development, PCB design, and embedded systems roles.
 
-[linkedin.com/in/aizaz741](https://www.linkedin.com/in/aizaz741)
+[linkedin](https://www.linkedin.com/in/aizaz741)
 
 Location: Nuremberg, Germany
 
@@ -32,29 +32,27 @@ CAN communication on the STM32F407 using the bxCAN peripheral in STM32CubeIDE.
 ## Professional Experience
 
 **Embedded Hardware Engineer - Scentronix B.V., Breda, Netherlands**
-***Jun. 2024 - Sep. 2025***
 
-Provided embedded solutions based on STM32 MCUs for scent making machines, designed multi-layer PCBs. Supported hardware bring-up, validation, and Python-based test automation.
+***Jun. 2024 - Sep. 2025***
+- Provided embedded solutions based on STM32 MCUs for scent making machines, designed multi-layer PCBs. Supported hardware bring-up, validation, and Python-based test automation.
 
 **Intern - Electrical Failure Analaysis - Infineon Technologies, Villach, Austria**
-***Feb. 2023 - Sep. 2023***
 
-Master thesis: Localization and Electrical Characterization of Open Defects in Integrated Circuits.
-Developed a frequency-domain transmission-line model to localize weak open defects in ICs from attenuation and phase-shift measurements.
+***Feb. 2023 - Sep. 2023***
+- Master thesis: Localization and Electrical Characterization of Open Defects in Integrated Circuits.
+- Developed a frequency-domain transmission-line model to localize weak open defects in ICs from attenuation and phase-shift measurements.
 
 **Electronics Engineer - Auvitronics Limited, Hub, Pakistan**
-***Jun. 2019 - Oct. 2020***
 
-Worked across embedded systems design (PIC, ATMEL) and maintenance of electronic control units in injection molding machines.
+***Jun. 2019 - Oct. 2020***
+- Worked across embedded systems design (PIC, ATMEL) and maintenance of electronic control units in injection molding machines.
 
 ## Education
 
-**M.Sc. Electrical Engineering - Politecnico di Milano**
+**M.Sc. Electrical Engineering - Politecnico di Milano** - Sep. 2020 - Oct. 2023
 - Thesis: Localization and Electrical Characterization of Open Defects in Integrated Circuits
-- Sep. 2020 - Oct. 2023
 - Grade: 100/110
 
-**B.E. Industrial Electronics - NED Univeristy of Engineering & Technology**
+**B.E. Industrial Electronics - NED Univeristy of Engineering & Technology** - Dec. 2014 - Dec. 2018
 - Thesis: Adaptable PID Controller for Industrial Hot and Cold Chamber - Delta PLC DVP20SX211T
-- Dec. 2014 - Dec. 2018
 - CGPA: 3.48/4.0
