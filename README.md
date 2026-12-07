@@ -6,8 +6,6 @@ I design and bring up electronics, from schematic and multilayer PCB layout to f
 
 [linkedin](https://www.linkedin.com/in/aizaz741)
 
-Location: Nuremberg, Germany
-
 ## Featured projects
 
 ### [CAN on STM32F407](https://github.com/aizaz741/CAN-on-STM32F407)
@@ -31,20 +29,14 @@ CAN communication on the STM32F407 using the bxCAN peripheral in STM32CubeIDE.
 
 ## Professional Experience
 
-**Embedded Hardware Engineer - Scentronix B.V., Breda, Netherlands**
-
-***Jun. 2024 - Sep. 2025***
+**Embedded Hardware Engineer - Scentronix B.V., Breda, Netherlands** - Jun. 2024 - Sep. 2025
 - Provided embedded solutions based on STM32 MCUs for scent making machines, designed multi-layer PCBs. Supported hardware bring-up, validation, and Python-based test automation.
 
-**Intern - Electrical Failure Analaysis - Infineon Technologies, Villach, Austria**
-
-***Feb. 2023 - Sep. 2023***
+**Intern - Electrical Failure Analaysis - Infineon Technologies, Villach, Austria** - Feb. 2023 - Sep. 2023
 - Master thesis: Localization and Electrical Characterization of Open Defects in Integrated Circuits.
 - Developed a frequency-domain transmission-line model to localize weak open defects in ICs from attenuation and phase-shift measurements.
 
-**Electronics Engineer - Auvitronics Limited, Hub, Pakistan**
-
-***Jun. 2019 - Oct. 2020***
+**Electronics Engineer - Auvitronics Limited, Hub, Pakistan** - Jun. 2019 - Oct. 2020
 - Worked across embedded systems design (PIC, ATMEL) and maintenance of electronic control units in injection molding machines.
 
 ## Education
